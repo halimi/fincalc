@@ -248,7 +248,7 @@ export default function Home() {
               FAQ
             </a>
           </nav>
-          <a href="#calculators" className={buttonVariants({ size: "sm" })}>
+          <a href="/mortgage-repayments-calculator" className={buttonVariants({ size: "sm" })}>
             Open calculators
             <ArrowRightIcon data-icon="inline-end" />
           </a>
@@ -277,7 +277,7 @@ export default function Home() {
               </p>
               <div className="flex flex-col gap-3 sm:flex-row">
                 <a
-                  href="#calculators"
+                  href="/mortgage-repayments-calculator"
                   className={cn(buttonVariants({ size: "lg" }), "h-11 px-5")}
                 >
                   Explore the calculators
@@ -528,13 +528,13 @@ export default function Home() {
                 </CardContent>
                 <CardFooter className="justify-between">
                   <a
-                    href="#mortgage"
+                    href="/mortgage-repayments-calculator"
                     className={buttonVariants({
                       variant: "outline",
                       size: "sm",
                     })}
                   >
-                    Explore details
+                    Open calculator
                     <ArrowRightIcon data-icon="inline-end" />
                   </a>
                   <span className="text-xs text-muted-foreground">
@@ -639,7 +639,7 @@ export default function Home() {
                 ))}
               </ul>
               <a
-                href="#calculators"
+                href="/mortgage-repayments-calculator"
                 className={cn(buttonVariants(), "h-9 px-4")}
               >
                 Open mortgage calculator
@@ -796,10 +796,10 @@ export default function Home() {
                 ))}
               </ul>
               <a
-                href="#calculators"
+                href="#compound"
                 className={cn(buttonVariants(), "h-9 px-4")}
               >
-                Open compound calculator
+                Explore compound interest
                 <ArrowRightIcon data-icon="inline-end" />
               </a>
             </div>
@@ -905,7 +905,7 @@ export default function Home() {
                   </p>
                   <div className="flex flex-col gap-3 sm:flex-row">
                     <a
-                      href="#calculators"
+                      href="/mortgage-repayments-calculator"
                       className={cn(
                         buttonVariants({ size: "lg" }),
                         "h-11 px-5",
@@ -951,7 +951,7 @@ export default function Home() {
             <div className="flex flex-col gap-2">
               <span className="text-sm font-medium">Calculators</span>
               <a
-                href="#mortgage"
+                href="/mortgage-repayments-calculator"
                 className="text-sm text-muted-foreground transition-colors hover:text-foreground"
               >
                 Mortgage repayments
