@@ -248,7 +248,10 @@ export default function Home() {
               FAQ
             </a>
           </nav>
-          <a href="/mortgage-repayments-calculator" className={buttonVariants({ size: "sm" })}>
+          <a
+            href="/mortgage-repayments-calculator"
+            className={buttonVariants({ size: "sm" })}
+          >
             Open calculators
             <ArrowRightIcon data-icon="inline-end" />
           </a>
@@ -588,13 +591,13 @@ export default function Home() {
                 </CardContent>
                 <CardFooter className="justify-between">
                   <a
-                    href="#compound"
+                    href="/compound-interest-calculator"
                     className={buttonVariants({
                       variant: "outline",
                       size: "sm",
                     })}
                   >
-                    Explore details
+                    Open calculator
                     <ArrowRightIcon data-icon="inline-end" />
                   </a>
                   <span className="text-xs text-muted-foreground">
@@ -796,10 +799,10 @@ export default function Home() {
                 ))}
               </ul>
               <a
-                href="#compound"
+                href="/compound-interest-calculator"
                 className={cn(buttonVariants(), "h-9 px-4")}
               >
-                Explore compound interest
+                Open compound interest calculator
                 <ArrowRightIcon data-icon="inline-end" />
               </a>
             </div>
@@ -957,7 +960,7 @@ export default function Home() {
                 Mortgage repayments
               </a>
               <a
-                href="#compound"
+                href="/compound-interest-calculator"
                 className="text-sm text-muted-foreground transition-colors hover:text-foreground"
               >
                 Compound interest

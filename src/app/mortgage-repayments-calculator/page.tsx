@@ -70,7 +70,7 @@ export default function MortgageRepaymentsCalculatorPage() {
               Mortgage
             </Link>
             <Link
-              href="/#compound"
+              href="/compound-interest-calculator"
               className="text-sm text-muted-foreground transition-colors hover:text-foreground"
             >
               Compound interest
@@ -180,7 +180,10 @@ export default function MortgageRepaymentsCalculatorPage() {
               </span>
             </Link>
             <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted-foreground">
-              <Link href="/" className="transition-colors hover:text-foreground">
+              <Link
+                href="/"
+                className="transition-colors hover:text-foreground"
+              >
                 Home
               </Link>
               <Link
@@ -190,7 +193,7 @@ export default function MortgageRepaymentsCalculatorPage() {
                 Mortgage calculator
               </Link>
               <Link
-                href="/#compound"
+                href="/compound-interest-calculator"
                 className="transition-colors hover:text-foreground"
               >
                 Compound interest
